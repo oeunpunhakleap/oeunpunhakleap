@@ -4,7 +4,6 @@
 
 <p align="center">
   <a href="https://github.com/oeunpunhakleap/Portfolio"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-111318?style=for-the-badge&amp;logo=react&amp;logoColor=white"></a>
-  <a href="https://github.com/oeunpunhakleap/Weather_Prediction"><img alt="Weather Prediction" src="https://img.shields.io/badge/Weather%20Prediction-111318?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
   <a href="https://github.com/oeunpunhakleap?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/Repositories-111318?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
 </p>
 
