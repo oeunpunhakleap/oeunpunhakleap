@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="100%" src="./horizon.svg" alt="Welcome to Punhakleap’s GitHub — moonlight over a mountain river">
+  <img width="100%" src="./pixel-horizon.svg" alt="Welcome to Punhakleap’s GitHub — a pixel cat overlooking a moonlit river">
 </p>
 
 <p align="center">
@@ -10,13 +10,13 @@
 
 <h2 align="center">✧ &nbsp; About me</h2>
 
-<img align="right" width="23%" src="./orbit.svg" alt="An astronaut floating among the stars">
+<img align="right" width="23%" src="./pixel-orbit.svg" alt="A pixel-art black cat in a space suit and red scarf">
 
-Hi, I’m **Punhakleap**. I build web apps and study Japanese. One of my favorite ways to practice both is to turn a tricky kanji reading into a game.
+Hi, I’m **Punhakleap**. I build web apps, games, and small tools that make everyday tasks easier.
 
-In **Kanji Quest**, you read a sentence, choose an answer, then listen to the whole sentence before Nori the Shiba walks to the next stop.
+I like figuring out how things work and turning what I learn into projects people can try. My favorite part is polishing the little details, from how a button feels to how a character moves.
 
-I’m also working on my [React portfolio](https://github.com/oeunpunhakleap/Portfolio) and exploring [weather prediction](https://github.com/oeunpunhakleap/Weather_Prediction).
+Take a look at my pinned projects below to see what I’ve been working on.
 
 <br clear="right">
 
