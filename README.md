@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="100%" src="./pixel-horizon.svg" alt="Welcome to Punhakleap’s GitHub — a pixel cat overlooking a moonlit river">
+  <img width="100%" src="./animated-horizon.svg" alt="Welcome to Punhakleap’s GitHub — a pixel cat overlooking a moonlit river">
 </p>
 
 <p align="center">
@@ -10,7 +10,7 @@
 
 <h2 align="center">✧ &nbsp; About me</h2>
 
-<img align="right" width="23%" src="./pixel-orbit.svg" alt="A pixel-art black cat in a space suit and red scarf">
+<img align="right" width="23%" src="./animated-orbit.svg" alt="A pixel-art black cat waving in a space suit and red scarf">
 
 Hi, I’m **Punhakleap**. I build web apps, games, and small tools that make everyday tasks easier.
 
