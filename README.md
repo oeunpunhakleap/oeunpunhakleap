@@ -39,4 +39,4 @@ I’m also working on my [React portfolio](https://github.com/oeunpunhakleap/Por
   <a href="https://github.com/oeunpunhakleap"><img width="49%" alt="Contribution streak for Punhakleap" src="https://streak-stats.demolab.com/?user=oeunpunhakleap&amp;theme=github-dark-blue&amp;hide_border=true&amp;ring=EEEEEE&amp;fire=FFFFFF&amp;currStreakLabel=FFFFFF"></a>
 </p>
 
-[![Daily contributions over the last month](https://github-readme-activity-graph.vercel.app/graph?username=oeunpunhakleap&bg_color=0d1117&color=eeeeee&line=ffffff&point=9fa8b5&area=true&area_color=555c66&hide_border=true&custom_title=Daily%20contributions)](https://github.com/oeunpunhakleap)
+<p align="center"><a href="https://github.com/oeunpunhakleap"><img width="100%" alt="Contribution history for Punhakleap" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=oeunpunhakleap&amp;theme=github_dark"></a></p>
